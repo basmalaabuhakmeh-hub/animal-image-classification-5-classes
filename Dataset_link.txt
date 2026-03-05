@@ -1,0 +1,5 @@
+https://www.kaggle.com/datasets/anthonytherrien/image-classification-64-classes-animal
+
+
+As we mentioned in the report we took a subset containing 5 classes of animals from this dataset.
+Animal classes chosen: Bear, bee , Butterfly, cheetah and cow 
